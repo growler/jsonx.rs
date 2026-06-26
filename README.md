@@ -1,5 +1,7 @@
 # jsonx
 
+[![Tests](https://github.com/growler/jsonx.rs/actions/workflows/test.yml/badge.svg)](https://github.com/growler/jsonx.rs/actions/workflows/test.yml) ![Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/growler/59a2da5c50d3b025d6bd11f265e735f7/raw/jsonx.rs-coverage.json) [![Docs](https://docs.rs/jsonx/badge.svg)](https://docs.rs/smol-tar) [![Crates.io](https://img.shields.io/crates/v/jsonx.svg?maxAge=2592000)](https://crates.io/crates/jsonx)
+
 A [serde](https://serde.rs)-enabled Rust implementation of the 
 [`dop251/jsonx`](https://github.com/dop251/jsonx) format --
 a superset of JSON that relaxes the syntax and adds typed value constructors.
