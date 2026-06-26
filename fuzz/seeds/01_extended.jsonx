@@ -1,0 +1,10 @@
+{
+    service: "billing",
+    replicas: int(3),
+    port: uint16(8080),
+    started: datetime("2024-01-02T15:04:05Z"),
+    upstream: ip("10.0.0.7"),
+    listen: ipport("[::1]:65000"),
+    payload: bytes("aGVsbG8="),
+    flags: [true, false,],
+}

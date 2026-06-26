@@ -1,0 +1,39 @@
+[package]
+name = "jsonx-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+
+[dependencies.jsonx]
+path = ".."
+
+# Keep some debug info in the fuzzers so libfuzzer crash reports have symbols.
+[profile.release]
+debug = 1
+
+[[bin]]
+name = "parse"
+path = "fuzz_targets/parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "roundtrip"
+path = "fuzz_targets/roundtrip.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "partial"
+path = "fuzz_targets/partial.rs"
+test = false
+doc = false
+bench = false

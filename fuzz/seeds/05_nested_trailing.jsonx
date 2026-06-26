@@ -1,0 +1,1 @@
+{ outer: { inner: [ { k: int(1), }, { k: int(2), }, ], }, ip6: ip("::1"), }

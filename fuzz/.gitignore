@@ -1,0 +1,10 @@
+target
+corpus
+artifacts
+coverage
+
+# Only the curated *.jsonx seeds are committed. libfuzzer writes discovered
+# inputs into seeds/ as 40-char hex files when it is passed as the first corpus
+# directory; ignore everything in seeds/ that is not a .jsonx seed.
+seeds/*
+!seeds/*.jsonx
